@@ -1,10 +1,10 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:040806,55:0b2a18,100:22ff6e&height=220&section=header&text=Manuel%20Bahamonde&fontSize=52&fontColor=dffef0&fontAlignY=36&animation=fadeIn&desc=AI-Driven%20Software%20Engineer&descSize=18&descAlignY=56" alt="Manuel Bahamonde" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:040806,55:0b2a18,100:22ff6e&height=220&section=header&text=Manuel%20Bahamonde&fontSize=52&fontColor=dffef0&fontAlignY=36&animation=fadeIn&desc=Software%20Engineer%20Pleno%20%7C%20PHP%2C%20Laravel%20e%20TypeScript%20%7C%20IA%20aplicada&descSize=18&descAlignY=56" alt="Manuel Bahamonde" />
 </p>
 
 <p align="center">
   <a href="https://github.com/NoClick11">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=22FF6E&center=true&vCenter=true&width=680&lines=Crio+solu%C3%A7%C3%B5es+com+intelig%C3%AAncia+artificial;Assistentes+de+IA+no+WhatsApp+e+em+chamadas;Agentes+com+tool+calling+e+orquestra%C3%A7%C3%A3o;RAG+com+os+dados+da+sua+empresa;Backend+s%C3%B3lido+%2B+Full+Stack;Desenvolvedor+Backend+Pleno+na+JusCalculos" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=22FF6E&center=true&vCenter=true&width=680&lines=Software+Engineer+Pleno;PHP%2C+Laravel+e+TypeScript;IA+aplicada%3A+RAG%2C+agentes+e+tool+calling;SEO%2C+Core+Web+Vitals+e+m%C3%A9tricas+de+campanhas;Autor+do+Click+NFS-e+%28open+source%29;Backend+Pleno+na+JusCalculos" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,7 +20,7 @@
 ```ts
 const manuel = {
   cargo:      "Desenvolvedor Backend Pleno @ JusCalculos",
-  foco:       ["Soluções com IA", "RAG", "Backend", "Full Stack"],
+  foco:       ["PHP / Laravel", "TypeScript", "IA aplicada", "SEO e tráfego pago"],
   experiencia: "3 anos transformando ideias em sistemas que rodam de verdade",
   agora:      "Migrando um sistema legado para uma plataforma moderna e escalável",
   gosto_de:   "Problemas complexos resolvidos com código limpo e arquitetura simples",
@@ -85,6 +85,34 @@ const manuel = {
       <img src="https://img.shields.io/badge/ComfyUI-0b2a18?style=flat-square" />
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://gestorpsicologo.com.br">🩺 GestorPsicologo</a></h3>
+      <sub>SaaS MULTI-CLÍNICA · LARAVEL + VUE</sub>
+      <p>Gestão para psicólogos: agenda, prontuário e anamnese, cobrança via Asaas, NFS-e, WhatsApp, videochamada e um assistente de IA com agentes e tool calling, com aquisição medida por Meta Ads e Google Ads.</p>
+      <img src="https://img.shields.io/badge/Laravel%2013-0b2a18?style=flat-square&logo=laravel&logoColor=22ff6e" />
+      <img src="https://img.shields.io/badge/Vue%203-0b2a18?style=flat-square&logo=vuedotjs&logoColor=22ff6e" />
+      <img src="https://img.shields.io/badge/LiveKit-0b2a18?style=flat-square" />
+      <img src="https://img.shields.io/badge/Reverb-0b2a18?style=flat-square" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+## 📈 SEO e crescimento
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔎 SEO e performance</h3>
+      SEO técnico, tráfego orgânico e <b>Core Web Vitals</b>, com leitura do Search Console para entender o que traz visitas e o que atrapalha o carregamento.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📣 Tráfego pago</h3>
+      Integração com <b>Meta Ads</b> e <b>Google Ads</b> (Pixel, Conversions API e conversões enviadas pelo servidor) para analisar as métricas das campanhas, na JusCalculos e no GestorPsicologo.
+    </td>
+  </tr>
 </table>
 
 <br />
@@ -92,8 +120,8 @@ const manuel = {
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,php,python,ts,vue,react&theme=dark" alt="Linguagens e frameworks" /><br />
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,kubernetes,githubactions&theme=dark" alt="Bancos, containers e CI/CD" />
+  <img src="https://skillicons.dev/icons?i=laravel,php,python,ts,js,vue,react,nodejs&theme=dark" alt="Linguagens e frameworks" /><br />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,githubactions&theme=dark" alt="Bancos, containers e CI/CD" />
 </p>
 
 <br />
